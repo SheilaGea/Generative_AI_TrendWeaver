@@ -2,6 +2,11 @@ import os
 from dotenv import load_dotenv
 from openai import OpenAI
 
+# Stable name used by the app
+def make_styling_output(report_md: str, persona: str | None = None) -> str:
+    return generate_styling(report_md, persona)
+
+
 SYSTEM_PROMPT = """You are a senior fashion stylist and merchandiser.
 Given a Trend Report (Markdown), generate practical styling output in Markdown with the following exact sections:
 

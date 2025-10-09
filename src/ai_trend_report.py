@@ -21,8 +21,8 @@ Given raw article text, produce a concise, structured Trend Report in Markdown w
 ## Styling Notes (How to Wear)
 - 3–5 practical tips for everyday wear
 
-## TL;DR (2–3 sentences)
-- short summary for a non-expert reader 
+## Quick Insight
+- Summarize the overall theme in 2–3 sentences.
 """
 
 def _load_openai_client():
@@ -55,3 +55,13 @@ Task: Write the Trend Report exactly in the requested Markdown sections."""
         max_tokens=700,
     )
     return resp.choices[0].message.content.strip()
+
+
+def make_trend_report(article_text: str, topic_hint: str | None = None) -> str:
+    """
+    Wrapper so the Streamlit app can pass topic_hint even if the underlying
+    generator doesn't support it. Adjust here if you add topic_hint support later.
+    """
+    # If your generator supports topic_hint, you can pass it through.
+    # For now we ignore it and call your existing function.
+    return generate_trend_report(article_text)

@@ -3,7 +3,8 @@ from dotenv import load_dotenv
 from news_api import article_from_url, fetch_guardian_fashion
 from ai_trend_report import generate_trend_report
 from ai_stylist import generate_styling
-from export_md import save_report_with_images
+from export_md import save_report_with_retail_links
+
 
 
 def main():
@@ -77,9 +78,11 @@ def main():
             styling = generate_styling(report, persona=persona)
             print("\n" + styling)
 
-            save = input("\n💾 Save report with images to Markdown file? (y/n): ").strip().lower()
+            save = input("\n💾 Save report with H&M links to Markdown file? (y/n): ").strip().lower()
             if save == "y":
-                save_report_with_images(report, styling)
+                from export_md import save_report_with_retail_links
+                # Swedish site (works well): 'sv_se'; change if needed ('en_gb', 'en_us', etc.)
+                save_report_with_retail_links(report, styling, out_path="trend_report.md", market="sv_se")
 
 
     else:

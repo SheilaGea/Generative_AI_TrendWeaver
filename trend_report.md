@@ -7,131 +7,120 @@
 ## Key Silhouettes
 - Draped corseted gowns
 - Micro-dresses with high hemlines
-- Slouchy denim styles
-- Oversized jackets sliced at the sides
+- Slouchy denim and oversized jackets
 - Wide-leg trousers
+- Tailored suits with a relaxed fit
 
 ## Color Directions
 - Lilac
 - Teal
 - Beige
-- Earthy neutrals
+- Earthy tones
+- Monochrome palettes
 
 ## Key Designers / Houses
-- **Stella McCartney**: Pioneering the use of sustainable materials like plant-based "fevvers" and leading the conversation around ethical fashion.
-- **LVMH**: Previously held a minority stake in McCartney's brand, representing the tension between luxury and sustainability.
-- **Other eco-conscious designers**: Influenced by McCartney's commitment to alternative materials and sustainability practices.
+- **Stella McCartney**: Pioneering sustainable fashion with innovative materials like "fevvers" and a commitment to ethical practices.
+- **Chloé**: Known for its eco-conscious collections that resonate with the same sustainability ethos.
+- **Gabriela Hearst**: Focuses on responsible luxury and sustainable practices in her designs.
 
 ## Fabrics & Textures
-- Plant-based "fevvers"
-- Sustainable materials (e.g., vegan leather)
-- Denim
-- Soft draping fabrics
+- Plant-based materials (fevvers)
+- Sustainable silk blends
+- Organic cotton
+- Recycled denim
+- Natural dyes
 
 ## Styling Notes (How to Wear)
-- Pair draped gowns with minimal accessories for a chic evening look.
-- Style micro-dresses with oversized jackets for a balanced silhouette.
-- Opt for slouchy denim with fitted tops for a relaxed yet polished outfit.
-- Incorporate wide-leg trousers with tailored blazers for a modern office ensemble.
-- Experiment with layering different textures for a unique, eco-friendly aesthetic.
+- Pair oversized jackets with fitted trousers for a balanced look.
+- Layer draped gowns over structured pieces for added dimension.
+- Mix sustainable fabrics with classic staples for an elevated everyday style.
+- Opt for monochromatic outfits to create a streamlined silhouette.
+- Incorporate unique textures, like fevvers, to add interest to simple ensembles.
 
-## TL;DR
-Stella McCartney's latest collection highlights sustainability with innovative materials like plant-based "fevvers" while showcasing bold silhouettes and vibrant colors. This trend emphasizes the importance of ethical fashion without sacrificing style or glamour.
+## Quick Insight
+The latest collection from Stella McCartney showcases a bold commitment to sustainability, introducing innovative materials that mimic traditional fashion elements without compromising ethical standards. With a focus on wearable silhouettes and a refined color palette, the trend emphasizes the intersection of style and environmental consciousness in modern fashion.
 
 ## Styling Output
 
 # Styling Output
 
 ## Outfit Combos
-- Evening — Draped corseted gown + N/A + Minimalist clutch + Strappy heels + Simple stud earrings.
-- Casual Day — Micro-dress + Oversized jacket + Chunky sneakers + Crossbody bag + Statement sunglasses.
-- Work — Fitted top + Wide-leg trousers + Tailored blazer + Pointed-toe flats + Sleek tote.
-- Weekend Brunch — Slouchy denim + Fitted tee + Light cardigan + Ankle boots + Layered necklaces.
-- Night Out — Micro-dress + Oversized leather jacket + Platform boots + Bold cuff bracelet + Choker.
-- Casual Friday — Boxy tee + Slouchy denim + Longline vest + Slip-on mules + Hoop earrings.
+- **Day Out** — Slouchy oversized jacket + Fitted white tee + Wide-leg trousers + Chunky sneakers + Minimalist crossbody bag.
+- **Evening Event** — Draped corseted gown + N/A + Lightweight cardigan + Strappy heels + Statement earrings.
+- **Casual Work** — Tailored suit jacket + Relaxed-fit blouse + Matching tailored trousers + Loafers + Structured tote.
+- **Weekend Brunch** — Micro-dress + Denim jacket + N/A + Ankle boots + Layered necklaces.
+- **Smart Casual** — Organic cotton turtleneck + Wide-leg trousers + Long blazer + Pointed-toe flats + Leather belt bag.
 
 ## Seasonal Palettes
-- SS (Spring/Summer): 
-  - Lilac — #EAB8E4
-  - Teal — #007C7A
-  - Beige — #D7C49B
-  - Soft Peach — #F9C8A0
-  - Earthy Olive — #C4D600
-  
-- AW (Autumn/Winter):
-  - Deep Plum — #5C4B8A
-  - Burnt Orange — #E57C20
-  - Charcoal Gray — #4E5452
-  - Earthy Brown — #6B4D4E
-  - Forest Green — #3C5A2E
+- **SS (Spring/Summer)**:
+  - Lilac — #D8BFD8
+  - Teal — #008080
+  - Beige — #F5F5DC
+  - Soft Coral — #FF6F61
+  - Light Mint — #98FF98
+
+- **AW (Autumn/Winter)**:
+  - Earthy Brown — #8B4513
+  - Olive Green — #556B2F
+  - Charcoal Grey — #36454F
+  - Deep Burgundy — #800000
+  - Mustard Yellow — #FFDB58
 
 ## Capsule (10–12 Items)
-- Draped corseted gown (lilac) — perfect for evening events while highlighting sustainability.
-- Micro-dress (beige) — versatile for day and night, pairs well with oversized jackets.
-- Oversized jacket (teal) — adds structure to softer silhouettes and balances proportions.
-- Slouchy denim (earthy olive) — comfortable yet stylish, pairs easily with fitted tops.
-- Wide-leg trousers (charcoal gray) — modern office staple that works with tailored pieces.
-- Fitted top (white) — essential layering piece that complements wide-leg trousers.
-- Tailored blazer (black) — classic piece that elevates casual looks for work.
-- Chunky sneakers (white) — on-trend footwear that adds a casual edge to dresses.
-- Ankle boots (black) — transitional footwear that works from day to night effortlessly.
-- Minimalist clutch (beige) — versatile accessory for both casual and formal occasions.
-- Statement sunglasses (tortoiseshell) — adds a touch of glamour while protecting from the sun.
-- Layered necklaces (gold) — perfect for enhancing simple tops and dresses without overpowering.
+- Boxy linen blazer (stone) — Perfect for layering over dresses or fitted tops, adding structure to soft silhouettes.
+- Relaxed-fit tailored trousers (charcoal) — Versatile for both work and casual outings, pairs well with various tops.
+- Draped corset top (lilac) — Adds a touch of elegance while being easily styled with high-waisted bottoms.
+- Oversized denim jacket (light wash) — A staple for layering, works with dresses and trousers alike.
+- Micro-dress (teal) — Statement piece for summer events, can be paired with chunky knits for cooler days.
+- Organic cotton turtleneck (beige) — Essential for layering in colder months, complements tailored looks beautifully.
+- Wide-leg recycled denim (dark blue) — Sustainable choice that adds a modern twist to casual outfits.
+- Lightweight cardigan (earthy tone) — Ideal for layering, provides warmth without bulk.
+- Chunky sneakers (white) — Adds a casual touch to elevated looks, works well with dresses and trousers.
+- Statement earrings (gold) — Elevates any outfit, perfect for evening looks or casual days.
+- Structured tote (black) — Practical yet chic, ideal for work and everyday use.
+- Layered necklaces (mixed metals) — Adds interest to simple outfits, can be styled in multiple ways.
 
 ## Notes
-- This trend suits those who appreciate bold silhouettes and sustainable fashion.
-- Avoid overly busy prints; stick to solid colors or subtle patterns for a polished look.
-- Balance bold pieces (like oversized jackets) with fitted items to maintain shape.
-- Look for budget-friendly options in sustainable fabrics, such as cotton or recycled materials.
-- Incorporate thrifted or second-hand pieces to enhance sustainability in your wardrobe.
+- **Who it suits**: This trend works for those who appreciate sustainable fashion and enjoy mixing modern silhouettes with classic pieces.
+- **What to avoid**: Steer clear of overly tight or restrictive garments; aim for comfort and ease in fit.
+- **How to balance bold prints**: Pair bold items with neutral pieces to maintain a cohesive look without overwhelming the outfit.
+- **Budget options**: Look for sustainable brands that offer eco-friendly materials at accessible price points, and consider thrifted pieces for unique finds.
+- **Texture mixing**: Combine different textures (e.g., soft silks with structured denim) to add depth and interest to your outfits.
 
-## Capsule (with images)
-- Draped corseted gown (lilac) — perfect for evening events while highlighting sustainability.
+## Ready-to-Buy
+- Boxy linen blazer (stone) — Perfect for layering over dresses or fitted tops, adding structure to soft silhouettes.
 
-  ![Draped corseted gown (lilac) — perfect for evening events while highlighting sustainability.](https://images.pexels.com/photos/32314614/pexels-photo-32314614.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+  **Ready-to-Buy (H&M):**
 
-- Micro-dress (beige) — versatile for day and night, pairs well with oversized jackets.
+  [Search on H&M →](https://www2.hm.com/sv_se/search-results.html?q=Boxy+linen+blazer)
 
-  ![Micro-dress (beige) — versatile for day and night, pairs well with oversized jackets.](https://images.pexels.com/photos/34110550/pexels-photo-34110550.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+- Relaxed-fit tailored trousers (charcoal) — Versatile for both work and casual outings, pairs well with various tops.
 
-- Oversized jacket (teal) — adds structure to softer silhouettes and balances proportions.
+  **Ready-to-Buy (H&M):**
 
-  ![Oversized jacket (teal) — adds structure to softer silhouettes and balances proportions.](https://images.pexels.com/photos/13831456/pexels-photo-13831456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+  [Search on H&M →](https://www2.hm.com/sv_se/search-results.html?q=Relaxed-fit+tailored+trousers)
 
-- Slouchy denim (earthy olive) — comfortable yet stylish, pairs easily with fitted tops.
+- Draped corset top (lilac) — Adds a touch of elegance while being easily styled with high-waisted bottoms.
 
-  ![Slouchy denim (earthy olive) — comfortable yet stylish, pairs easily with fitted tops.](https://images.pexels.com/photos/8296856/pexels-photo-8296856.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+  **Ready-to-Buy (H&M):**
 
-- Wide-leg trousers (charcoal gray) — modern office staple that works with tailored pieces.
+  [Search on H&M →](https://www2.hm.com/sv_se/search-results.html?q=Draped+corset+top)
 
-  ![Wide-leg trousers (charcoal gray) — modern office staple that works with tailored pieces.](https://images.pexels.com/photos/1585611/pexels-photo-1585611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+- Oversized denim jacket (light wash) — A staple for layering, works with dresses and trousers alike.
 
-- Fitted top (white) — essential layering piece that complements wide-leg trousers.
+  **Ready-to-Buy (H&M):**
 
-  ![Fitted top (white) — essential layering piece that complements wide-leg trousers.](https://images.pexels.com/photos/4087576/pexels-photo-4087576.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+  [Search on H&M →](https://www2.hm.com/sv_se/search-results.html?q=Oversized+denim+jacket)
 
-- Tailored blazer (black) — classic piece that elevates casual looks for work.
+- Micro-dress (teal) — Statement piece for summer events, can be paired with chunky knits for cooler days.
 
-  ![Tailored blazer (black) — classic piece that elevates casual looks for work.](https://images.pexels.com/photos/1812237/pexels-photo-1812237.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+  **Ready-to-Buy (H&M):**
 
-- Chunky sneakers (white) — on-trend footwear that adds a casual edge to dresses.
+  [Search on H&M →](https://www2.hm.com/sv_se/search-results.html?q=Micro-dress)
 
-  ![Chunky sneakers (white) — on-trend footwear that adds a casual edge to dresses.](https://images.pexels.com/photos/6800781/pexels-photo-6800781.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+- Organic cotton turtleneck (beige) — Essential for layering in colder months, complements tailored looks beautifully.
 
-- Ankle boots (black) — transitional footwear that works from day to night effortlessly.
+  **Ready-to-Buy (H&M):**
 
-  ![Ankle boots (black) — transitional footwear that works from day to night effortlessly.](https://images.pexels.com/photos/1812237/pexels-photo-1812237.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
-
-- Minimalist clutch (beige) — versatile accessory for both casual and formal occasions.
-
-  ![Minimalist clutch (beige) — versatile accessory for both casual and formal occasions.](https://images.pexels.com/photos/3434997/pexels-photo-3434997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
-
-- Statement sunglasses (tortoiseshell) — adds a touch of glamour while protecting from the sun.
-
-  ![Statement sunglasses (tortoiseshell) — adds a touch of glamour while protecting from the sun.](https://images.pexels.com/photos/27596644/pexels-photo-27596644.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
-
-- Layered necklaces (gold) — perfect for enhancing simple tops and dresses without overpowering.
-
-  ![Layered necklaces (gold) — perfect for enhancing simple tops and dresses without overpowering.](https://images.pexels.com/photos/5898466/pexels-photo-5898466.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
+  [Search on H&M →](https://www2.hm.com/sv_se/search-results.html?q=Organic+cotton+turtleneck)
 
