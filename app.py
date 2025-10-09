@@ -1,4 +1,4 @@
-# app.py
+
 import os, sys, re, io
 sys.path.append(os.path.join(os.path.dirname(__file__), "src"))
 import streamlit as st
@@ -80,7 +80,7 @@ if not make_styling_output:
 
 # ---------- Title & Subtitle ----------
 
-st.markdown('<h1 class="tw-title">TrendWeaver - Fashion Trend &amp; Styling Assistant</h1>', unsafe_allow_html=True)
+st.markdown('<h1 class="tw-title">TrendWeaver </h1>', unsafe_allow_html=True)
 st.markdown(" ")
 st.markdown(" ")
 st.markdown(" ")
@@ -92,8 +92,8 @@ st.markdown(" ")
 
 st.sidebar.header(" ")
 st.sidebar.header(" ")
+st.sidebar.header("Fashion Trend  &amp;  Styling Assistant")
 st.sidebar.header(" ")
-st.sidebar.header("Search")
 mode = st.sidebar.radio("Source", ["Guardian Search", "Paste Article URL"], index=0)
 st.sidebar.header(" ")
 query = st.sidebar.text_input("Guardian query", value="fashion")
@@ -130,7 +130,7 @@ with tab_how:
     with spacer: st.empty()
 
     with left:
-        st.header("📝 How it works")
+        st.header("📝 How it works:")
         st.markdown("""
 1. Use the **sidebar** to select the source:
    - **Guardian Search**: enter a query and click **Run**.
@@ -319,15 +319,67 @@ def extract_palette_color_names(palettes_md: str) -> list[str]:
 
     return names
 
+
 # ----------------------------------------------
 #  Trend Report tab 
 # ----------------------------------------------
+
 with tab_report:
-    st.header("📰 Trend Report")
+    st.header("Trend Report:")
+
     if ss.report_md:
-        st.markdown(strip_top_report_heading(ss.report_md))
+        c1, c2 = st.columns([1.5, 1])
+
+        with c1:
+            st.markdown(strip_top_report_heading(ss.report_md))
+
+        with c2:
+            img_url = None
+            placeholder_path = None
+
+            # Find a local placeholder if present
+            for p in [
+                os.path.join(os.path.dirname(__file__), "assets", "no_image.jpg"),
+                os.path.join(os.path.dirname(__file__), "no_image.jpg"),
+                os.path.join(os.path.dirname(__file__), "assets", "no_image.png"),
+                os.path.join(os.path.dirname(__file__), "no_image.png"),
+            ]:
+                if os.path.exists(p):
+                    placeholder_path = p
+                    break
+
+            with st.spinner("Loading article image…"):
+                # Case 1 — Guardian article dict already carries an image
+                if ss.picked and ss.picked.get("image"):
+                    img_url = ss.picked["image"]
+
+                # Case 2 — Try to scrape og:image from the page
+                elif ss.picked and ss.picked.get("url"):
+                    try:
+                        import requests, re
+                        resp = requests.get(ss.picked["url"], timeout=6)
+                        if resp.ok:
+                            m = re.search(
+                                r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']',
+                                resp.text, flags=re.IGNORECASE
+                            )
+                            if m:
+                                img_url = m.group(1)
+                    except Exception:
+                        pass
+
+            # Render result (URL, then placeholder, then a tiny note)
+            if img_url:
+                st.image(img_url, caption="From The Guardian", use_container_width=True)
+            elif placeholder_path:
+                st.image(placeholder_path, caption="Image unavailable", use_container_width=True)
+            else:
+                st.caption("No image found for this article.")
     else:
         st.info("Use the **How it works** tab to run a search and select an article.")
+ 
+
+
 
 
 # ----------------------------------------------
@@ -335,7 +387,7 @@ with tab_report:
 # ----------------------------------------------
 
 with tab_style:
-    st.header("Styling Output")
+    st.header("Styling Output:")
     if ss.styling_md:
         # Rename display only
         styling_view = re.sub(r'(?mi)^##\s*Capsule\s*\(10–12 Items\)', '## Capsule', ss.styling_md)
@@ -530,7 +582,8 @@ with tab_style:
                 st.exception(e)
 
 
-        # Export PDF
+        # ----- Export PDF ------   
+        
         st.markdown("---"); st.subheader("📥 Export")
         pdf_bytes = build_pdf_bytes(styling_view, embedded_capsule_md or "")
         if pdf_bytes:
@@ -545,22 +598,18 @@ with tab_style:
 #  Dashboards tab 
 # ----------------------------------------------
 with tab_dash:
-    st.header("Dashboards")
+    st.header("Dashboards:")
 
-    # ---- Shared date range for dashboards (scoped to this tab) ----
-    from datetime import date, timedelta
-
-    st.subheader("📅 Date Range")
-    col1, col2 = st.columns(2)
-    with col1:
-        from_date = st.date_input("From", date.today() - timedelta(days=90), key="dash_from")
-    with col2:
-        to_date = st.date_input("To", date.today(), key="dash_to")
-
-    st.divider()
-
-    # ------ Color Buzz — Top Colors Mentioned in Fashion Articles -----
+    # ---------------- Color Buzz — Top Colors Mentioned ----------------
     st.subheader("📊 Color Buzz")
+
+    # Date range JUST for Color Buzz
+    from datetime import date, timedelta
+    cb_col1, cb_col2 = st.columns(2)
+    with cb_col1:
+        cb_from_date = st.date_input("From (Color Buzz only)", date.today() - timedelta(days=90), key="cb_from")
+    with cb_col2:
+        cb_to_date = st.date_input("To (Color Buzz only)", date.today(), key="cb_to")
 
     dash_query = st.text_input(
         "Guardian keyword filter (Color Buzz)",
@@ -576,8 +625,8 @@ with tab_dash:
             with st.spinner("Fetching Guardian articles…"):
                 texts = analytics.guardian_texts(
                     query=dash_query,
-                    from_date=str(from_date),
-                    to_date=str(to_date),
+                    from_date=str(cb_from_date),
+                    to_date=str(cb_to_date),
                     max_articles=int(max_articles),
                     section="fashion",
                 )
@@ -596,10 +645,35 @@ with tab_dash:
 
                 if counts:
                     names, values = zip(*counts)
+
+                    # Map each color name to its visual color
+                    color_map = {
+                        "red": "#D00000",
+                        "blue": "#1E90FF",
+                        "black": "#333333",
+                        "white": "#E0E0E0",
+                        "green": "#228B22",
+                        "beige": "#F5F5DC",
+                        "pink": "#FF69B4",
+                        "grey": "#A9A9A9",
+                        "brown": "#8B4513",
+                        "yellow": "#FFD700",
+                        "purple": "#800080",
+                        "orange": "#FFA500",
+                        # extras if they appear in text
+                        "lilac": "#D8B2E2",
+                        "teal": "#007C92",
+                        "mint": "#98FF98",
+                        "olive": "#556B2F",
+                        "charcoal": "#4B4B4D",
+                        "rust": "#B65A2D",
+                    }
+                    bar_colors = [color_map.get(name.lower(), "#D00000") for name in names]
+
                     fig = go.Figure([go.Bar(
                         x=names,
                         y=values,
-                        marker_color="#D00000",   # red bars
+                        marker_color=bar_colors,
                         hovertemplate="%{x}: %{y} mentions<extra></extra>"
                     )])
                     fig.update_layout(
@@ -618,10 +692,11 @@ with tab_dash:
 
     st.divider()
 
-    # ------ Trend Detector (news volume over time) ------
+
+    # ---------------- Trend Detector — Volume Over Time ----------------
     st.subheader("📊 Trend Detector")
 
-    # Default this input to the Color Buzz query if available
+    # Default Trend Detector query = Color Buzz query if set
     default_td_query = st.session_state.get("cb_query", "fashion")
     trend_query = st.text_input(
         "Guardian keyword filter (Trend Detector)",
@@ -630,22 +705,21 @@ with tab_dash:
         key="td_query",
     )
 
-    col_td1, col_td2 = st.columns([1, 1])
-    with col_td1:
-        bucket = st.radio("Bucket", ["Weekly", "Daily"], horizontal=True, index=0, key="td_bucket")
-    with col_td2:
-        auto_run = st.checkbox("Auto-run on change", value=True, key="td_autorun",
-                               help="Update chart automatically on input change")
-
-    run_trend = st.button("Run Trend Detector", key="td_run")
+    # Only bucket selector (no button, no checkbox)
+    bucket = st.radio("Bucket", ["Weekly", "Daily"], horizontal=True, index=0, key="td_bucket")
 
     def _run_trend_detector():
         try:
+            # Always fetch a large, fixed window (last 365 days)
+            from datetime import date, timedelta
+            td_to = date.today()
+            td_from = td_to - timedelta(days=365)
+
             with st.spinner("Computing article volume over time…"):
                 series = analytics.guardian_timeseries(
                     query=trend_query,
-                    from_date=str(from_date),
-                    to_date=str(to_date),
+                    from_date=str(td_from),
+                    to_date=str(td_to),
                     section="fashion",
                     bucket=("W" if bucket == "Weekly" else "D"),
                     max_articles=1000,
@@ -669,12 +743,13 @@ with tab_dash:
             k2.metric("Peak period", f"{peak_count}", help=str(peak_date))
             k3.metric(f"Avg per {bucket.lower()}", f"{avg_count}")
 
+            # Interactive line chart
             fig = go.Figure()
             fig.add_trace(go.Scatter(
                 x=x_dates, y=y_counts,
                 mode="lines+markers",
                 name="Articles",
-                line=dict(color="#D00000", width=3),   # red brand line
+                line=dict(color="#D00000", width=3),
                 marker=dict(color="#D00000", size=6),
                 hovertemplate="Date: %{x}<br>Articles: %{y}<extra></extra>"
             ))
@@ -687,15 +762,24 @@ with tab_dash:
             ]
 
             fig.update_layout(
-                title=f"Guardian Fashion — {trend_query or 'all'} ({bucket})",
+                title=dict(
+                    text=f"Guardian Fashion — {trend_query or 'all'} ({bucket})",
+                    x=0.01, xanchor="left",
+                    y=0.98, yanchor="top",
+                    pad=dict(b=10)
+                ),
                 xaxis=dict(
-                    rangeselector=dict(buttons=buttons),
+                    rangeselector=dict(
+                        buttons=buttons,
+                        y=1.20,
+                        yanchor="top"
+                    ),
                     rangeslider=dict(visible=True),
                     type="date"
                 ),
                 yaxis_title="Articles",
                 xaxis_title="Time",
-                margin=dict(l=40, r=20, t=60, b=40),
+                margin=dict(l=40, r=20, t=90, b=40),
                 hovermode="x unified",
                 template="plotly_white",
             )
@@ -706,37 +790,52 @@ with tab_dash:
             st.error("Trend Detector failed.")
             st.exception(e)
 
-    if auto_run or run_trend:
-        _run_trend_detector()
+    # Always auto-run on page load or input change
+    _run_trend_detector()
 
- 
+
 
 # ----------------------------------------------
 #  About tab 
 # ----------------------------------------------
 
 with tab_about:
-    st.header("About TrendWeaver")  
-    st.markdown("""
+    st.header("About TrendWeaver:")  
+    col_at1, col_at2 = st.columns([1.2, 0.8], gap="large")
+    with col_at1:            
+        st.markdown("""
 
-    **TrendWeaver** transforms real-world fashion journalism into **actionable insights** and **style inspiration**.  
-    It uses AI to analyze runway coverage, designer interviews, and cultural signals — translating them into clear **trend reports**, **outfit ideas**, and **seasonal palettes** you can actually wear.  
+        **TrendWeaver** transforms real-world fashion journalism into **actionable insights** and **style inspiration**.  
+        It uses AI to analyze runway coverage, designer interviews, and cultural signals — translating them into clear **trend reports**, **outfit ideas**, and **seasonal palettes** you can actually wear.  
 
-    Designed for **fashion creatives, stylists, and data-driven trend lovers**, TrendWeaver blends **AI analysis**, **storytelling**, and **retail context** to bridge the gap between **editorial trends** and **everyday style**.
+        Designed for **fashion creatives, stylists, and data-driven trend lovers**, TrendWeaver blends **AI analysis**, **storytelling**, and **retail context** to bridge the gap between **editorial trends** and **everyday style**.
 
-    ---
-    """)
+        """)
+
+    with col_at2:
+            for p in [
+                os.path.join(os.path.dirname(__file__), "assets", "about.jpg"),
+                os.path.join(os.path.dirname(__file__), "about.jpg"),
+            ]:
+                if os.path.exists(p):
+                    st.image(p, use_container_width=True); break
+                
+    st.markdown("---")
+               
 
     st.subheader("🧠 **Powered by:**")
     st.markdown("""
-    - **OpenAI GPT-4o** — for trend and styling analysis  
-    - **The Guardian API** — for real-time fashion journalism  
+    - **OpenAI GPT-4o** — for fashion trend and styling analysis  
+    - **The Guardian Open Platform API** — for live fashion journalism and keyword analytics  
     - **H&M Retail Search (Web)** — for ready-to-buy product matching  
-    - **Streamlit** — for interface and interactivity  
+    - **Plotly** — for interactive data visualizations in dashboards   
+    - **Streamlit** — for the web interface and user interaction  
     - **ReportLab** — for PDF export  
-
-    ---
     """)
+
+    st.markdown("---")
+    
+
     st.header("👩🏻‍💻 **Built by:** ")
 
     st.subheader("Sheila Géa")
