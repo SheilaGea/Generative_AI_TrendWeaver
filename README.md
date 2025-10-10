@@ -4,7 +4,7 @@
 
 Built with **OpenAI GPT-4o**, **The Guardian API**, and **H&M Web Search**, the app connects data, storytelling, and design — turning runway insights into wearable ideas.  
 
-🌐 **Live App:** [trendweaver-sheilagea.streamlit.app](https://trendweaver.streamlit.app/)  
+🌐 **Live App:** [trendweaver.app](https://trendweaver.streamlit.app/)  
 
 ---
 
