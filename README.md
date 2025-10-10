@@ -4,8 +4,7 @@
 
 Built with **OpenAI GPT-4o**, **The Guardian API**, and **H&M Web Search**, the app connects data, storytelling, and design — turning runway insights into wearable ideas.  
 
-🌐 **Live App:** [trendweaver-sheilagea.streamlit.app](https://trendweaver-sheilagea.streamlit.app)  
-📂 **Repository:** [github.com/SheilaGea/Generative_AI_TrendWeaver](https://github.com/SheilaGea/Generative_AI_TrendWeaver)
+🌐 **Live App:** [trendweaver-sheilagea.streamlit.app](https://trendweaver.streamlit.app/)  
 
 ---
 
@@ -50,7 +49,30 @@ Explore fashion data in real time:
 - **H&M Retail Search (Web)** — ready-to-buy links  
 - **Streamlit** — UI & interactivity  
 - **Plotly** — data dashboards  
-- **ReportLab** — PDF export  
+- **ReportLab** — PDF export
+
+  
+---
+
+## 🌈 Streamlit Cloud Deployment
+
+- Deployed at trendweaver-sheilagea.streamlit.app
+
+- Secrets managed securely via Streamlit → Settings → Secrets
+
+- Python version: 3.11
+
+---
+
+## 👩🏻‍💻 Built by:
+
+Sheila Géa — Multidisciplinary Designer & Data Analyst
+
+🌐 sheiladgea.com
+
+💼 linkedin.com/in/sheilagea
+
+📂 github.com/sheilagea
 
 ---
 
@@ -76,26 +98,4 @@ GUARDIAN_API_KEY=your_guardian_key
 # 5️⃣ Run the Streamlit app
 streamlit run app.py
 
----
 
-##🌈 Streamlit Cloud Deployment
-
-Deployed at trendweaver-sheilagea.streamlit.app
-
-Secrets managed securely via Streamlit → Settings → Secrets
-
-Python version: 3.11
-
----
-
- ## 💬 About
-
-## 👩🏻‍💻 Built by:
-
-Sheila Géa — Multidisciplinary Designer & Data Analyst
-
-🌐 sheiladgea.com
-
-💼 linkedin.com/in/sheilagea
-
-📂 github.com/sheilagea
