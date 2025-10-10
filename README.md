@@ -68,11 +68,11 @@ Explore fashion data in real time:
 
 Sheila Géa — Multidisciplinary Designer & Data Analyst
 
-🌐 sheiladgea.com
+🌐 [sheiladgea.com](https://www.sheiladgea.com/home)  
 
-💼 linkedin.com/in/sheilagea
+💼 [linkedin.com](https://www.linkedin.com/in/sheilagea/) 
 
-📂 github.com/sheilagea
+📂 [github.com](https://github.com/SheilaGea/) 
 
 ---
 
