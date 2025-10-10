@@ -1,126 +1,101 @@
-# 👗 TrendWeaver – AI Fashion Trend & Styling Assistant
+# 👗 TrendWeaver — Fashion Trend & Styling Assistant  
 
-**TrendWeaver** transforms fashion news into actionable wardrobe inspiration.  
-It pulls real articles from *The Guardian* fashion section, analyzes them with **OpenAI**, and creates an AI-powered **Trend Report**, **Styling Output**, and **Capsule Wardrobe** — with a Markdown export that can include representative images.
+**TrendWeaver** transforms real-world fashion journalism into **AI-powered trend analysis, styling output, and live dashboards** — all inside an interactive Streamlit app.  
 
----
+Built with **OpenAI GPT-4o**, **The Guardian API**, and **H&M Web Search**, the app connects data, storytelling, and design — turning runway insights into wearable ideas.  
 
-## ✨ Features
-
-- 📰 **News Integration** — Fetches current fashion articles via **The Guardian API**
-- 💬 **Trend Summarization** — Uses **OpenAI (GPT-4o-mini)** to extract silhouettes, colors, fabrics, designers
-- 👠 **Styling Generation** — Builds ready-to-wear outfit ideas, seasonal color palettes, and a capsule wardrobe
-- 🖼️ **Visual Export** — Outputs a Markdown report (`trend_report.md`) with representative **Pexels** images (plus optional OpenAI Vision re-rank for better matches)
-- 🔒 **Secure Setup** — API keys stored in `.env` (ignored by Git)
-- ⚙️ **Modular Design** — Separate modules for news, parsing, AI reports, image search, and export
+🌐 **Live App:** [trendweaver-sheilagea.streamlit.app](https://trendweaver-sheilagea.streamlit.app)  
+📂 **Repository:** [github.com/SheilaGea/Generative_AI_TrendWeaver](https://github.com/SheilaGea/Generative_AI_TrendWeaver)
 
 ---
 
-## 🧠 Architecture
+## ✨ Features  
 
-```
-The Guardian API  ──►  news_api.py
-                          │
-                          ▼
-                   ai_trend_report.py  ──►  Trend Report (Markdown)
-                          │
-                          ▼
-                     ai_stylist.py     ──►  Styling + Capsule (Markdown)
-                          │
-                          ▼
-  Pexels API + (optional) OpenAI Vision ──►  export_md.py ──► trend_report.md
-```
+### 📰 **Trend Report**
+AI-generated reports summarizing silhouettes, color directions, designers, and fabrics — based on fashion articles from *The Guardian*.  
+
+### 👗 **Styling Output**
+Practical outfit combinations, seasonal palettes (SS/AW), capsule wardrobes, and **Ready-to-Buy (H&M)** recommendations — all exported as PDF.  
+
+### 📊 **Dashboards**
+Explore fashion data in real time:
+- **Color Buzz:** Detect the most mentioned colors in fashion media.  
+- **Trend Detector:** Visualize how often key fashion terms appear in articles over time.  
+
+### 💡 **Interactive UI**
+- Modern Streamlit interface with tabs for each section.  
+- Automatic AI generation once an article is selected.  
+- Real-time Guardian keyword filters.  
 
 ---
 
-## 🚀 Quickstart
+## ⚙️ Tech Stack  
 
-### 1) Create & activate a virtual environment
+| Category | Tools |
+|-----------|-------|
+| **AI / NLP** | OpenAI GPT-4o |
+| **Data Source** | The Guardian Open Platform API |
+| **Retail Links** | H&M Web Search (scraped JSON) |
+| **Web App** | Streamlit |
+| **Visualization** | Plotly, Matplotlib |
+| **PDF Export** | ReportLab |
+| **Environment** | Python 3.11, `venv`, `.env` / Streamlit Secrets |
+
+---
+
+## 🧠 Powered by  
+
+- **OpenAI GPT-4o** — trend & styling analysis  
+- **The Guardian API** — live fashion journalism  
+- **H&M Retail Search (Web)** — ready-to-buy links  
+- **Streamlit** — UI & interactivity  
+- **Plotly** — data dashboards  
+- **ReportLab** — PDF export  
+
+---
+
+## 🚀 Run Locally  
+
 ```bash
+# 1️⃣ Clone the repository
+git clone https://github.com/SheilaGea/Generative_AI_TrendWeaver.git
+cd Generative_AI_TrendWeaver
+
+# 2️⃣ Create a virtual environment
 python3 -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
-```
+source .venv/bin/activate  # macOS/Linux
+# or .venv\Scripts\activate  # Windows
 
-### 2) Add a `.env` file (do NOT commit this)
-```bash
+# 3️⃣ Install dependencies
+pip install -r requirements.txt
+
+# 4️⃣ Add your .env file
 OPENAI_API_KEY=your_openai_key
 GUARDIAN_API_KEY=your_guardian_key
-PEXELS_API_KEY=your_pexels_key
 
-# Optional toggles for image re-ranking (safe defaults shown)
-ENABLE_VISION_RERANK=true
-MAX_RERANK_ITEMS=10
-CANDIDATES_PER_ITEM=6
-```
-
-### 3) Run TrendWeaver
-```bash
-python src/main.py
-```
-
-**Demo flow:**
-1. Choose **2** (Search The Guardian Fashion API)  
-2. Pick an article → AI generates the **Trend Report**  
-3. Generate **Styling Output** (outfits, palettes, capsule)  
-4. Choose **y** to save a Markdown report with images → open `trend_report.md`
+# 5️⃣ Run the Streamlit app
+streamlit run app.py
 
 ---
 
-## 🧰 Tech Stack
+##🌈 Streamlit Cloud Deployment
 
-| Layer        | Technology                |
-|--------------|---------------------------|
-| Data Source  | The Guardian Open API     |
-| Core AI      | OpenAI (GPT-4o-mini)      |
-| Images       | Pexels REST API           |
-| Re-ranking   | OpenAI Vision (optional)  |
-| Language     | Python 3.11+              |
-| Output       | Markdown (`trend_report.md`) |
+Deployed at trendweaver-sheilagea.streamlit.app
+
+Secrets managed securely via Streamlit → Settings → Secrets
+
+Python version: 3.11
 
 ---
 
-## 📁 Project Structure
+ ## 💬 About
 
-```
-trendweaver/
-├─ src/
-│  ├─ main.py
-│  ├─ news_api.py
-│  ├─ trend_parser.py
-│  ├─ ai_trend_report.py
-│  ├─ ai_stylist.py
-│  ├─ image_api.py
-│  ├─ ai_image_ranker.py
-│  └─ export_md.py
-├─ .env              # your API keys (never commit)
-├─ .gitignore
-├─ requirements.txt
-└─ README.md
-```
+## 👩🏻‍💻 Built by:
 
----
+Sheila Géa — Multidisciplinary Designer & Data Analyst
 
-## 🔍 Known Limitations
+🌐 sheiladgea.com
 
-- Pexels images are **representative** (not guaranteed to match garment type/color perfectly)
-- Color filtering can bias to solid-color images
-- No “ready to buy” product links yet (this is a content/inspiration demo)
-- Article text may be truncated for token safety
+💼 linkedin.com/in/sheilagea
 
----
-
-## 🚧 Next Steps
-
-- **Retailer links (Ready-to-Buy):** add 2–3 store sources (e.g., Zara, H&M, COS) per capsule item  
-- **Better visual matching:** combine Pexels/Unsplash with OpenAI Vision re-rank and allow manual overrides  
-- **Streamlit UI:** simple web UI to select article, persona, and download report  
-- **Caching & cost controls:** cache Guardian results and image URLs; throttle re-rank calls  
-- **Tests:** unit tests for parsing and capsule extraction
-
----
-
-
-## 📜 License
-MIT License © 2025 Sheila Géa
+📂 github.com/sheilagea
